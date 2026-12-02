@@ -473,3 +473,8 @@
 .tela__vazio a {
   color: var(--cor-destaque);
 }
+
+.campo textarea {
+  resize: none;
+  height: clamp(5rem, 15dvh, 10rem);
+}
