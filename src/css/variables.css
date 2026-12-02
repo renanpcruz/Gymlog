@@ -1,0 +1,24 @@
+/* Variáveis globais do GymLog: cores e medidas em um só lugar. */
+
+:root {
+  --cor-fundo: #111827;
+  --cor-superficie: #1f2937;
+  --cor-borda: #374151;
+  --cor-texto: #f9fafb;
+  --cor-texto-suave: #9ca3af;
+  --cor-destaque: #22c55e;
+  --cor-sobre-destaque: #052e16;
+  --cor-perigo: #ef4444;
+
+  --espaco-1: 8px;
+  --espaco-2: 16px;
+  --espaco-3: 24px;
+
+  --raio: 12px;
+  --altura-navbar: 64px;
+  --largura-maxima: 480px;
+
+    /* Margens de segurança: barras do sistema (Android) ou 0 no computador. */
+  --safe-top: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px));
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px));
+}
