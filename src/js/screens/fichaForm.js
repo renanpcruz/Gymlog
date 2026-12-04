@@ -7,9 +7,10 @@ import {
   listarFichas,
   excluirFicha,
 } from "../db/workoutsRepository.js";
+import { confirmar } from "../components/confirmar.js";
+import { escolherDaBiblioteca } from "../components/seletorExercicio.js";
 import { escaparHtml } from "../utils/html.js";
 import { gerarId } from "../utils/id.js";
-import { confirmar } from "../components/confirmar.js";
 
 const NOMES_SUGERIDOS = ["A", "B", "C"];
 
@@ -20,15 +21,28 @@ async function sugerirNome() {
   return NOMES_SUGERIDOS.find((nome) => !emUso.has(nome)) ?? "";
 }
 
+// Bloco de imagem do exercício (só aparece se houver imagem).
+function htmlImagens(ex) {
+  if (!ex.imagens || ex.imagens.length === 0) return "";
+  return `
+    <div class="exercicio__imagens">
+      ${ex.imagens.map((src) => `<img src="${escaparHtml(src)}" alt="" loading="lazy" />`).join("")}
+    </div>`;
+}
+
 // HTML de um bloco de exercício (com os valores atuais, se houver).
+// Guarda grupo e imagens em data-* ou em campos ocultos, para não se perderem ao salvar.
 function htmlExercicio(ex) {
   return `
-    <div class="exercicio" data-id="${escaparHtml(ex.id)}" role="group">
+    <div class="exercicio" data-id="${escaparHtml(ex.id)}"
+         data-grupo="${escaparHtml(ex.grupo ?? "")}"
+         data-imagens="${escaparHtml(JSON.stringify(ex.imagens ?? []))}" role="group">
       <div class="exercicio__topo">
         <span class="exercicio__numero"></span>
         <button type="button" class="botao botao--perigo botao--pequeno"
                 data-acao="remover">Remover</button>
       </div>
+      ${htmlImagens(ex)}
       <label class="campo">Nome do exercício
         <input type="text" name="nome" maxlength="80"
                value="${escaparHtml(ex.nome ?? "")}" placeholder="ex.: Supino reto" />
@@ -87,7 +101,6 @@ export async function renderFichaForm(id) {
   }
 
   const nomeInicial = ficha ? ficha.nome : await sugerirNome();
-  // Ficha nova começa com um exercício em branco para facilitar.
   const exerciciosIniciais = ficha ? ficha.exercicios : [{ id: gerarId() }];
 
   const secao = document.createElement("section");
@@ -105,9 +118,14 @@ export async function renderFichaForm(id) {
       <div class="lista-exercicios">
         ${exerciciosIniciais.map(htmlExercicio).join("")}
       </div>
-      <button type="button" class="botao botao--secundario" data-acao="adicionar">
-        + Adicionar exercício
-      </button>
+      <div class="formulario__adicionar">
+        <button type="button" class="botao botao--secundario" data-acao="adicionar">
+          + Exercício em branco
+        </button>
+        <button type="button" class="botao botao--secundario" data-acao="biblioteca">
+          Escolher da biblioteca
+        </button>
+      </div>
 
       <p class="formulario__erro" role="alert" hidden></p>
 
@@ -115,7 +133,8 @@ export async function renderFichaForm(id) {
         <a href="#/treinos" class="botao botao--secundario">Cancelar</a>
         <button type="submit" class="botao">Salvar</button>
       </div>
-            ${
+
+      ${
         ficha
           ? `<div class="formulario__zona-perigo">
                <button type="button" class="botao botao--perigo" data-acao="excluir-ficha">
@@ -144,11 +163,39 @@ export async function renderFichaForm(id) {
 
   renumerar();
 
-  // Cliques nos botões "Adicionar" e "Remover" (delegação de eventos).
-  form.addEventListener("click", (evento) => {
+  form.addEventListener("click", async (evento) => {
     const botao = evento.target.closest("[data-acao]");
     if (!botao) return;
-        if (botao.dataset.acao === "excluir-ficha") {
+
+    if (botao.dataset.acao === "adicionar") {
+      lista.insertAdjacentHTML("beforeend", htmlExercicio({ id: gerarId() }));
+      renumerar();
+      lista.lastElementChild.querySelector('[name="nome"]').focus();
+    }
+
+    if (botao.dataset.acao === "biblioteca") {
+      const escolhido = await escolherDaBiblioteca();
+      if (!escolhido) return;
+      // Preenche o nome e as imagens, sem apagar o que já está digitado.
+      lista.insertAdjacentHTML(
+        "beforeend",
+        htmlExercicio({
+          id: gerarId(),
+          nome: escolhido.nome,
+          grupo: escolhido.grupo,
+          imagens: escolhido.imagens,
+        }),
+      );
+      renumerar();
+      lista.lastElementChild.querySelector('[name="series"]').focus();
+    }
+
+    if (botao.dataset.acao === "remover") {
+      botao.closest(".exercicio").remove();
+      renumerar();
+    }
+
+    if (botao.dataset.acao === "excluir-ficha") {
       confirmar({
         titulo: `Excluir a ficha "${ficha.nome}"?`,
         texto:
@@ -165,22 +212,10 @@ export async function renderFichaForm(id) {
           mostrarErro("Não foi possível excluir. Tente novamente.");
         }
       });
-      return;
-    }
-
-    if (botao.dataset.acao === "adicionar") {
-      lista.insertAdjacentHTML("beforeend", htmlExercicio({ id: gerarId() }));
-      renumerar();
-      lista.lastElementChild.querySelector('[name="nome"]').focus();
-    }
-
-    if (botao.dataset.acao === "remover") {
-      botao.closest(".exercicio").remove();
-      renumerar();
     }
   });
 
-  // Lê os exercícios que estão na tela. Devolve { exercicios } ou { erro }.
+  // Lê os exercícios da tela, incluindo grupo e imagens guardados no bloco.
   function lerExercicios() {
     const exercicios = [];
     const blocos = [...lista.querySelectorAll(".exercicio")];
@@ -201,6 +236,9 @@ export async function renderFichaForm(id) {
         return { erro: `${posicao}: descanso deve ser um número inteiro (segundos).` };
       }
 
+      const grupo = el.dataset.grupo || null;
+      const imagens = JSON.parse(el.dataset.imagens || "[]");
+
       exercicios.push({
         id: el.dataset.id,
         nome: valor("nome"),
@@ -209,6 +247,8 @@ export async function renderFichaForm(id) {
         carga: valor("carga"),
         descanso,
         observacoes: valor("observacoes"),
+        grupo,
+        imagens,
       });
     }
     return { exercicios };

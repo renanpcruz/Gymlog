@@ -4,6 +4,7 @@ import { executar, STORE_FICHAS } from "./database.js";
 import { gerarId } from "../utils/id.js";
 
 // Garante que cada exercício tenha id e todos os campos previstos.
+// Garante que cada exercício tenha id e todos os campos previstos.
 function normalizarExercicio(ex) {
   return {
     id: ex.id ?? gerarId(),
@@ -13,6 +14,8 @@ function normalizarExercicio(ex) {
     carga: ex.carga ?? "",
     descanso: ex.descanso ?? null, // em segundos
     observacoes: ex.observacoes ?? "",
+    grupo: ex.grupo ?? null, // grupo muscular (da biblioteca)
+    imagens: Array.isArray(ex.imagens) ? ex.imagens : [], // caminhos das imagens
   };
 }
 

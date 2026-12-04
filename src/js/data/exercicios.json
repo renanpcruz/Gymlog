@@ -1,0 +1,1649 @@
+[
+  {
+    "id": "Barbell_Bench_Press_-_Medium_Grip",
+    "nome": "Supino reto com barra",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Barbell_Bench_Press_-_Medium_Grip-0.webp",
+      "exercicios/Barbell_Bench_Press_-_Medium_Grip-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+    "nome": "Supino inclinado com barra",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Barbell_Incline_Bench_Press_-_Medium_Grip-0.webp",
+      "exercicios/Barbell_Incline_Bench_Press_-_Medium_Grip-1.webp"
+    ]
+  },
+  {
+    "id": "Decline_Barbell_Bench_Press",
+    "nome": "Supino declinado com barra",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Decline_Barbell_Bench_Press-0.webp",
+      "exercicios/Decline_Barbell_Bench_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Bench_Press",
+    "nome": "Supino reto com halteres",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Dumbbell_Bench_Press-0.webp",
+      "exercicios/Dumbbell_Bench_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Incline_Dumbbell_Press",
+    "nome": "Supino inclinado com halteres",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Incline_Dumbbell_Press-0.webp",
+      "exercicios/Incline_Dumbbell_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Decline_Dumbbell_Bench_Press",
+    "nome": "Supino declinado com halteres",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Decline_Dumbbell_Bench_Press-0.webp",
+      "exercicios/Decline_Dumbbell_Bench_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Machine_Bench_Press",
+    "nome": "Supino na máquina",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Machine_Bench_Press-0.webp",
+      "exercicios/Machine_Bench_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Smith_Machine_Bench_Press",
+    "nome": "Supino reto no Smith",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Smith_Machine_Bench_Press-0.webp",
+      "exercicios/Smith_Machine_Bench_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Smith_Machine_Incline_Bench_Press",
+    "nome": "Supino inclinado no Smith",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Smith_Machine_Incline_Bench_Press-0.webp",
+      "exercicios/Smith_Machine_Incline_Bench_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Flyes",
+    "nome": "Crucifixo reto com halteres",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Dumbbell_Flyes-0.webp",
+      "exercicios/Dumbbell_Flyes-1.webp"
+    ]
+  },
+  {
+    "id": "Incline_Dumbbell_Flyes",
+    "nome": "Crucifixo inclinado com halteres",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Incline_Dumbbell_Flyes-0.webp",
+      "exercicios/Incline_Dumbbell_Flyes-1.webp"
+    ]
+  },
+  {
+    "id": "Butterfly",
+    "nome": "Crucifixo na máquina (voador)",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Butterfly-0.webp",
+      "exercicios/Butterfly-1.webp"
+    ]
+  },
+  {
+    "id": "Cable_Crossover",
+    "nome": "Crucifixo no cabo (crossover)",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Cable_Crossover-0.webp",
+      "exercicios/Cable_Crossover-1.webp"
+    ]
+  },
+  {
+    "id": "Low_Cable_Crossover",
+    "nome": "Crucifixo no cabo, polia baixa",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Low_Cable_Crossover-0.webp",
+      "exercicios/Low_Cable_Crossover-1.webp"
+    ]
+  },
+  {
+    "id": "Pushups",
+    "nome": "Flexão de braço",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Pushups-0.webp",
+      "exercicios/Pushups-1.webp"
+    ]
+  },
+  {
+    "id": "Push-Up_Wide",
+    "nome": "Flexão de braço aberta",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Push-Up_Wide-0.webp",
+      "exercicios/Push-Up_Wide-1.webp"
+    ]
+  },
+  {
+    "id": "Incline_Push-Up",
+    "nome": "Flexão de braço inclinada",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Incline_Push-Up-0.webp",
+      "exercicios/Incline_Push-Up-1.webp"
+    ]
+  },
+  {
+    "id": "Decline_Push-Up",
+    "nome": "Flexão de braço declinada",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Decline_Push-Up-0.webp",
+      "exercicios/Decline_Push-Up-1.webp"
+    ]
+  },
+  {
+    "id": "Dips_-_Chest_Version",
+    "nome": "Paralelas (foco no peito)",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Dips_-_Chest_Version-0.webp",
+      "exercicios/Dips_-_Chest_Version-1.webp"
+    ]
+  },
+  {
+    "id": "Bent-Arm_Dumbbell_Pullover",
+    "nome": "Pullover com halter",
+    "grupo": "Peito",
+    "imagens": [
+      "exercicios/Bent-Arm_Dumbbell_Pullover-0.webp",
+      "exercicios/Bent-Arm_Dumbbell_Pullover-1.webp"
+    ]
+  },
+  {
+    "id": "Wide-Grip_Lat_Pulldown",
+    "nome": "Puxada frontal aberta",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Wide-Grip_Lat_Pulldown-0.webp",
+      "exercicios/Wide-Grip_Lat_Pulldown-1.webp"
+    ]
+  },
+  {
+    "id": "Close-Grip_Front_Lat_Pulldown",
+    "nome": "Puxada frontal, pegada fechada",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Close-Grip_Front_Lat_Pulldown-0.webp",
+      "exercicios/Close-Grip_Front_Lat_Pulldown-1.webp"
+    ]
+  },
+  {
+    "id": "V-Bar_Pulldown",
+    "nome": "Puxada com triângulo",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/V-Bar_Pulldown-0.webp",
+      "exercicios/V-Bar_Pulldown-1.webp"
+    ]
+  },
+  {
+    "id": "Underhand_Cable_Pulldowns",
+    "nome": "Puxada supinada no cabo",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Underhand_Cable_Pulldowns-0.webp",
+      "exercicios/Underhand_Cable_Pulldowns-1.webp"
+    ]
+  },
+  {
+    "id": "Straight-Arm_Pulldown",
+    "nome": "Pulldown com braços estendidos",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Straight-Arm_Pulldown-0.webp",
+      "exercicios/Straight-Arm_Pulldown-1.webp"
+    ]
+  },
+  {
+    "id": "Pullups",
+    "nome": "Barra fixa (pegada pronada)",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Pullups-0.webp",
+      "exercicios/Pullups-1.webp"
+    ]
+  },
+  {
+    "id": "Chin-Up",
+    "nome": "Barra fixa supinada",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Chin-Up-0.webp",
+      "exercicios/Chin-Up-1.webp"
+    ]
+  },
+  {
+    "id": "Band_Assisted_Pull-Up",
+    "nome": "Barra fixa assistida com elástico",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Band_Assisted_Pull-Up-0.webp",
+      "exercicios/Band_Assisted_Pull-Up-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Cable_Rows",
+    "nome": "Remada sentada no cabo",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Seated_Cable_Rows-0.webp",
+      "exercicios/Seated_Cable_Rows-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_One-arm_Cable_Pulley_Rows",
+    "nome": "Remada unilateral sentada no cabo",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Seated_One-arm_Cable_Pulley_Rows-0.webp",
+      "exercicios/Seated_One-arm_Cable_Pulley_Rows-1.webp"
+    ]
+  },
+  {
+    "id": "Bent_Over_Barbell_Row",
+    "nome": "Remada curvada com barra",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Bent_Over_Barbell_Row-0.webp",
+      "exercicios/Bent_Over_Barbell_Row-1.webp"
+    ]
+  },
+  {
+    "id": "Reverse_Grip_Bent-Over_Rows",
+    "nome": "Remada curvada supinada",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Reverse_Grip_Bent-Over_Rows-0.webp",
+      "exercicios/Reverse_Grip_Bent-Over_Rows-1.webp"
+    ]
+  },
+  {
+    "id": "Bent_Over_Two-Dumbbell_Row",
+    "nome": "Remada curvada com halteres",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Bent_Over_Two-Dumbbell_Row-0.webp",
+      "exercicios/Bent_Over_Two-Dumbbell_Row-1.webp"
+    ]
+  },
+  {
+    "id": "One-Arm_Dumbbell_Row",
+    "nome": "Remada unilateral com halter (serrote)",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/One-Arm_Dumbbell_Row-0.webp",
+      "exercicios/One-Arm_Dumbbell_Row-1.webp"
+    ]
+  },
+  {
+    "id": "T-Bar_Row_with_Handle",
+    "nome": "Remada cavalinho (T-bar)",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/T-Bar_Row_with_Handle-0.webp",
+      "exercicios/T-Bar_Row_with_Handle-1.webp"
+    ]
+  },
+  {
+    "id": "Smith_Machine_Bent_Over_Row",
+    "nome": "Remada curvada no Smith",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Smith_Machine_Bent_Over_Row-0.webp",
+      "exercicios/Smith_Machine_Bent_Over_Row-1.webp"
+    ]
+  },
+  {
+    "id": "Inverted_Row",
+    "nome": "Remada invertida",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Inverted_Row-0.webp",
+      "exercicios/Inverted_Row-1.webp"
+    ]
+  },
+  {
+    "id": "Leverage_High_Row",
+    "nome": "Remada alta na máquina",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Leverage_High_Row-0.webp",
+      "exercicios/Leverage_High_Row-1.webp"
+    ]
+  },
+  {
+    "id": "Leverage_Iso_Row",
+    "nome": "Remada articulada na máquina",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Leverage_Iso_Row-0.webp",
+      "exercicios/Leverage_Iso_Row-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Deadlift",
+    "nome": "Levantamento terra",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Barbell_Deadlift-0.webp",
+      "exercicios/Barbell_Deadlift-1.webp"
+    ]
+  },
+  {
+    "id": "Rack_Pulls",
+    "nome": "Rack pull",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Rack_Pulls-0.webp",
+      "exercicios/Rack_Pulls-1.webp"
+    ]
+  },
+  {
+    "id": "Hyperextensions_Back_Extensions",
+    "nome": "Extensão lombar (hiperextensão)",
+    "grupo": "Costas",
+    "imagens": [
+      "exercicios/Hyperextensions_Back_Extensions-0.webp",
+      "exercicios/Hyperextensions_Back_Extensions-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Shoulder_Press",
+    "nome": "Desenvolvimento com halteres",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Dumbbell_Shoulder_Press-0.webp",
+      "exercicios/Dumbbell_Shoulder_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Dumbbell_Press",
+    "nome": "Desenvolvimento sentado com halteres",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Seated_Dumbbell_Press-0.webp",
+      "exercicios/Seated_Dumbbell_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Barbell_Military_Press",
+    "nome": "Desenvolvimento militar sentado com barra",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Seated_Barbell_Military_Press-0.webp",
+      "exercicios/Seated_Barbell_Military_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Military_Press",
+    "nome": "Desenvolvimento militar em pé",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Standing_Military_Press-0.webp",
+      "exercicios/Standing_Military_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Arnold_Dumbbell_Press",
+    "nome": "Desenvolvimento Arnold",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Arnold_Dumbbell_Press-0.webp",
+      "exercicios/Arnold_Dumbbell_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Machine_Shoulder_Military_Press",
+    "nome": "Desenvolvimento na máquina",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Machine_Shoulder_Military_Press-0.webp",
+      "exercicios/Machine_Shoulder_Military_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Smith_Machine_Overhead_Shoulder_Press",
+    "nome": "Desenvolvimento no Smith",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Smith_Machine_Overhead_Shoulder_Press-0.webp",
+      "exercicios/Smith_Machine_Overhead_Shoulder_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Side_Lateral_Raise",
+    "nome": "Elevação lateral com halteres",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Side_Lateral_Raise-0.webp",
+      "exercicios/Side_Lateral_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Side_Lateral_Raise",
+    "nome": "Elevação lateral sentado com halteres",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Seated_Side_Lateral_Raise-0.webp",
+      "exercicios/Seated_Side_Lateral_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Low-Pulley_Deltoid_Raise",
+    "nome": "Elevação lateral no cabo",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Standing_Low-Pulley_Deltoid_Raise-0.webp",
+      "exercicios/Standing_Low-Pulley_Deltoid_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Front_Dumbbell_Raise",
+    "nome": "Elevação frontal com halteres",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Front_Dumbbell_Raise-0.webp",
+      "exercicios/Front_Dumbbell_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Front_Plate_Raise",
+    "nome": "Elevação frontal com anilha",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Front_Plate_Raise-0.webp",
+      "exercicios/Front_Plate_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Front_Cable_Raise",
+    "nome": "Elevação frontal no cabo",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Front_Cable_Raise-0.webp",
+      "exercicios/Front_Cable_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Reverse_Flyes",
+    "nome": "Crucifixo inverso com halteres",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Reverse_Flyes-0.webp",
+      "exercicios/Reverse_Flyes-1.webp"
+    ]
+  },
+  {
+    "id": "Reverse_Machine_Flyes",
+    "nome": "Crucifixo inverso na máquina",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Reverse_Machine_Flyes-0.webp",
+      "exercicios/Reverse_Machine_Flyes-1.webp"
+    ]
+  },
+  {
+    "id": "Cable_Rear_Delt_Fly",
+    "nome": "Crucifixo inverso no cabo",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Cable_Rear_Delt_Fly-0.webp",
+      "exercicios/Cable_Rear_Delt_Fly-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Bent-Over_Rear_Delt_Raise",
+    "nome": "Elevação posterior sentado inclinado",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Seated_Bent-Over_Rear_Delt_Raise-0.webp",
+      "exercicios/Seated_Bent-Over_Rear_Delt_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Face_Pull",
+    "nome": "Face pull",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Face_Pull-0.webp",
+      "exercicios/Face_Pull-1.webp"
+    ]
+  },
+  {
+    "id": "Upright_Barbell_Row",
+    "nome": "Remada alta com barra",
+    "grupo": "Ombros",
+    "imagens": [
+      "exercicios/Upright_Barbell_Row-0.webp",
+      "exercicios/Upright_Barbell_Row-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Shrug",
+    "nome": "Encolhimento com barra",
+    "grupo": "Trapézio",
+    "imagens": [
+      "exercicios/Barbell_Shrug-0.webp",
+      "exercicios/Barbell_Shrug-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Shrug",
+    "nome": "Encolhimento com halteres",
+    "grupo": "Trapézio",
+    "imagens": [
+      "exercicios/Dumbbell_Shrug-0.webp",
+      "exercicios/Dumbbell_Shrug-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Dumbbell_Upright_Row",
+    "nome": "Remada alta com halteres",
+    "grupo": "Trapézio",
+    "imagens": [
+      "exercicios/Standing_Dumbbell_Upright_Row-0.webp",
+      "exercicios/Standing_Dumbbell_Upright_Row-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Curl",
+    "nome": "Rosca direta com barra",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Barbell_Curl-0.webp",
+      "exercicios/Barbell_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "EZ-Bar_Curl",
+    "nome": "Rosca direta com barra W",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/EZ-Bar_Curl-0.webp",
+      "exercicios/EZ-Bar_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Bicep_Curl",
+    "nome": "Rosca direta com halteres",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Dumbbell_Bicep_Curl-0.webp",
+      "exercicios/Dumbbell_Bicep_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Alternate_Bicep_Curl",
+    "nome": "Rosca alternada com halteres",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Dumbbell_Alternate_Bicep_Curl-0.webp",
+      "exercicios/Dumbbell_Alternate_Bicep_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Hammer_Curls",
+    "nome": "Rosca martelo",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Hammer_Curls-0.webp",
+      "exercicios/Hammer_Curls-1.webp"
+    ]
+  },
+  {
+    "id": "Alternate_Hammer_Curl",
+    "nome": "Rosca martelo alternada",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Alternate_Hammer_Curl-0.webp",
+      "exercicios/Alternate_Hammer_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Cable_Hammer_Curls_-_Rope_Attachment",
+    "nome": "Rosca martelo na corda (cabo)",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Cable_Hammer_Curls_-_Rope_Attachment-0.webp",
+      "exercicios/Cable_Hammer_Curls_-_Rope_Attachment-1.webp"
+    ]
+  },
+  {
+    "id": "Incline_Dumbbell_Curl",
+    "nome": "Rosca inclinada com halteres",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Incline_Dumbbell_Curl-0.webp",
+      "exercicios/Incline_Dumbbell_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Preacher_Curl",
+    "nome": "Rosca Scott",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Preacher_Curl-0.webp",
+      "exercicios/Preacher_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Concentration_Curls",
+    "nome": "Rosca concentrada",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Concentration_Curls-0.webp",
+      "exercicios/Concentration_Curls-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Biceps_Cable_Curl",
+    "nome": "Rosca no cabo em pé",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Standing_Biceps_Cable_Curl-0.webp",
+      "exercicios/Standing_Biceps_Cable_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "High_Cable_Curls",
+    "nome": "Rosca no cabo, polia alta",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/High_Cable_Curls-0.webp",
+      "exercicios/High_Cable_Curls-1.webp"
+    ]
+  },
+  {
+    "id": "Machine_Bicep_Curl",
+    "nome": "Rosca na máquina",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Machine_Bicep_Curl-0.webp",
+      "exercicios/Machine_Bicep_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Reverse_Barbell_Curl",
+    "nome": "Rosca inversa com barra",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Reverse_Barbell_Curl-0.webp",
+      "exercicios/Reverse_Barbell_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Zottman_Curl",
+    "nome": "Rosca Zottman",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Zottman_Curl-0.webp",
+      "exercicios/Zottman_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Spider_Curl",
+    "nome": "Rosca aranha",
+    "grupo": "Bíceps",
+    "imagens": [
+      "exercicios/Spider_Curl-0.webp",
+      "exercicios/Spider_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Triceps_Pushdown",
+    "nome": "Tríceps pulley (barra reta)",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Triceps_Pushdown-0.webp",
+      "exercicios/Triceps_Pushdown-1.webp"
+    ]
+  },
+  {
+    "id": "Triceps_Pushdown_-_Rope_Attachment",
+    "nome": "Tríceps na corda",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Triceps_Pushdown_-_Rope_Attachment-0.webp",
+      "exercicios/Triceps_Pushdown_-_Rope_Attachment-1.webp"
+    ]
+  },
+  {
+    "id": "Triceps_Pushdown_-_V-Bar_Attachment",
+    "nome": "Tríceps pulley com barra V",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Triceps_Pushdown_-_V-Bar_Attachment-0.webp",
+      "exercicios/Triceps_Pushdown_-_V-Bar_Attachment-1.webp"
+    ]
+  },
+  {
+    "id": "Reverse_Grip_Triceps_Pushdown",
+    "nome": "Tríceps pulley, pegada invertida",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Reverse_Grip_Triceps_Pushdown-0.webp",
+      "exercicios/Reverse_Grip_Triceps_Pushdown-1.webp"
+    ]
+  },
+  {
+    "id": "EZ-Bar_Skullcrusher",
+    "nome": "Tríceps testa com barra W",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/EZ-Bar_Skullcrusher-0.webp",
+      "exercicios/EZ-Bar_Skullcrusher-1.webp"
+    ]
+  },
+  {
+    "id": "Lying_Dumbbell_Tricep_Extension",
+    "nome": "Tríceps testa com halteres",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Lying_Dumbbell_Tricep_Extension-0.webp",
+      "exercicios/Lying_Dumbbell_Tricep_Extension-1.webp"
+    ]
+  },
+  {
+    "id": "Triceps_Overhead_Extension_with_Rope",
+    "nome": "Tríceps francês na corda (cabo)",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Triceps_Overhead_Extension_with_Rope-0.webp",
+      "exercicios/Triceps_Overhead_Extension_with_Rope-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Dumbbell_Triceps_Extension",
+    "nome": "Tríceps francês com halter em pé",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Standing_Dumbbell_Triceps_Extension-0.webp",
+      "exercicios/Standing_Dumbbell_Triceps_Extension-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Triceps_Press",
+    "nome": "Tríceps francês sentado",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Seated_Triceps_Press-0.webp",
+      "exercicios/Seated_Triceps_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Tricep_Dumbbell_Kickback",
+    "nome": "Tríceps coice com halter",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Tricep_Dumbbell_Kickback-0.webp",
+      "exercicios/Tricep_Dumbbell_Kickback-1.webp"
+    ]
+  },
+  {
+    "id": "Cable_One_Arm_Tricep_Extension",
+    "nome": "Tríceps unilateral no cabo",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Cable_One_Arm_Tricep_Extension-0.webp",
+      "exercicios/Cable_One_Arm_Tricep_Extension-1.webp"
+    ]
+  },
+  {
+    "id": "Machine_Triceps_Extension",
+    "nome": "Tríceps na máquina",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Machine_Triceps_Extension-0.webp",
+      "exercicios/Machine_Triceps_Extension-1.webp"
+    ]
+  },
+  {
+    "id": "Close-Grip_Barbell_Bench_Press",
+    "nome": "Supino fechado com barra",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Close-Grip_Barbell_Bench_Press-0.webp",
+      "exercicios/Close-Grip_Barbell_Bench_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Bench_Dips",
+    "nome": "Mergulho no banco",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Bench_Dips-0.webp",
+      "exercicios/Bench_Dips-1.webp"
+    ]
+  },
+  {
+    "id": "Dips_-_Triceps_Version",
+    "nome": "Paralelas (foco no tríceps)",
+    "grupo": "Tríceps",
+    "imagens": [
+      "exercicios/Dips_-_Triceps_Version-0.webp",
+      "exercicios/Dips_-_Triceps_Version-1.webp"
+    ]
+  },
+  {
+    "id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+    "nome": "Rosca de punho com barra (palmas para cima)",
+    "grupo": "Antebraço",
+    "imagens": [
+      "exercicios/Palms-Up_Barbell_Wrist_Curl_Over_A_Bench-0.webp",
+      "exercicios/Palms-Up_Barbell_Wrist_Curl_Over_A_Bench-1.webp"
+    ]
+  },
+  {
+    "id": "Palms-Down_Wrist_Curl_Over_A_Bench",
+    "nome": "Rosca de punho inversa (palmas para baixo)",
+    "grupo": "Antebraço",
+    "imagens": [
+      "exercicios/Palms-Down_Wrist_Curl_Over_A_Bench-0.webp",
+      "exercicios/Palms-Down_Wrist_Curl_Over_A_Bench-1.webp"
+    ]
+  },
+  {
+    "id": "Wrist_Roller",
+    "nome": "Rolo de punho",
+    "grupo": "Antebraço",
+    "imagens": [
+      "exercicios/Wrist_Roller-0.webp",
+      "exercicios/Wrist_Roller-1.webp"
+    ]
+  },
+  {
+    "id": "Farmers_Walk",
+    "nome": "Caminhada do fazendeiro",
+    "grupo": "Antebraço",
+    "imagens": [
+      "exercicios/Farmers_Walk-0.webp",
+      "exercicios/Farmers_Walk-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Squat",
+    "nome": "Agachamento livre com barra",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Barbell_Squat-0.webp",
+      "exercicios/Barbell_Squat-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Full_Squat",
+    "nome": "Agachamento completo com barra",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Barbell_Full_Squat-0.webp",
+      "exercicios/Barbell_Full_Squat-1.webp"
+    ]
+  },
+  {
+    "id": "Front_Barbell_Squat",
+    "nome": "Agachamento frontal",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Front_Barbell_Squat-0.webp",
+      "exercicios/Front_Barbell_Squat-1.webp"
+    ]
+  },
+  {
+    "id": "Goblet_Squat",
+    "nome": "Agachamento goblet",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Goblet_Squat-0.webp",
+      "exercicios/Goblet_Squat-1.webp"
+    ]
+  },
+  {
+    "id": "Bodyweight_Squat",
+    "nome": "Agachamento livre (peso corporal)",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Bodyweight_Squat-0.webp",
+      "exercicios/Bodyweight_Squat-1.webp"
+    ]
+  },
+  {
+    "id": "Smith_Machine_Squat",
+    "nome": "Agachamento no Smith",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Smith_Machine_Squat-0.webp",
+      "exercicios/Smith_Machine_Squat-1.webp"
+    ]
+  },
+  {
+    "id": "Hack_Squat",
+    "nome": "Agachamento hack",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Hack_Squat-0.webp",
+      "exercicios/Hack_Squat-1.webp"
+    ]
+  },
+  {
+    "id": "Weighted_Sissy_Squat",
+    "nome": "Agachamento sissy com peso",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Weighted_Sissy_Squat-0.webp",
+      "exercicios/Weighted_Sissy_Squat-1.webp"
+    ]
+  },
+  {
+    "id": "Leg_Press",
+    "nome": "Leg press",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Leg_Press-0.webp",
+      "exercicios/Leg_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Leg_Extensions",
+    "nome": "Cadeira extensora",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Leg_Extensions-0.webp",
+      "exercicios/Leg_Extensions-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Lunges",
+    "nome": "Avanço com halteres",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Dumbbell_Lunges-0.webp",
+      "exercicios/Dumbbell_Lunges-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Lunge",
+    "nome": "Avanço com barra",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Barbell_Lunge-0.webp",
+      "exercicios/Barbell_Lunge-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Walking_Lunge",
+    "nome": "Passada com barra",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Barbell_Walking_Lunge-0.webp",
+      "exercicios/Barbell_Walking_Lunge-1.webp"
+    ]
+  },
+  {
+    "id": "Bodyweight_Walking_Lunge",
+    "nome": "Passada (peso corporal)",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Bodyweight_Walking_Lunge-0.webp",
+      "exercicios/Bodyweight_Walking_Lunge-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Rear_Lunge",
+    "nome": "Afundo para trás com halteres",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Dumbbell_Rear_Lunge-0.webp",
+      "exercicios/Dumbbell_Rear_Lunge-1.webp"
+    ]
+  },
+  {
+    "id": "Split_Squat_with_Dumbbells",
+    "nome": "Afundo estático com halteres",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Split_Squat_with_Dumbbells-0.webp",
+      "exercicios/Split_Squat_with_Dumbbells-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Step_Ups",
+    "nome": "Step-up com halteres",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Dumbbell_Step_Ups-0.webp",
+      "exercicios/Dumbbell_Step_Ups-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Step_Ups",
+    "nome": "Step-up com barra",
+    "grupo": "Quadríceps",
+    "imagens": [
+      "exercicios/Barbell_Step_Ups-0.webp",
+      "exercicios/Barbell_Step_Ups-1.webp"
+    ]
+  },
+  {
+    "id": "Lying_Leg_Curls",
+    "nome": "Mesa flexora",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Lying_Leg_Curls-0.webp",
+      "exercicios/Lying_Leg_Curls-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Leg_Curl",
+    "nome": "Cadeira flexora",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Seated_Leg_Curl-0.webp",
+      "exercicios/Seated_Leg_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Leg_Curl",
+    "nome": "Flexora em pé",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Standing_Leg_Curl-0.webp",
+      "exercicios/Standing_Leg_Curl-1.webp"
+    ]
+  },
+  {
+    "id": "Romanian_Deadlift",
+    "nome": "Stiff (terra romeno)",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Romanian_Deadlift-0.webp",
+      "exercicios/Romanian_Deadlift-1.webp"
+    ]
+  },
+  {
+    "id": "Stiff-Legged_Barbell_Deadlift",
+    "nome": "Stiff com barra",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Stiff-Legged_Barbell_Deadlift-0.webp",
+      "exercicios/Stiff-Legged_Barbell_Deadlift-1.webp"
+    ]
+  },
+  {
+    "id": "Stiff-Legged_Dumbbell_Deadlift",
+    "nome": "Stiff com halteres",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Stiff-Legged_Dumbbell_Deadlift-0.webp",
+      "exercicios/Stiff-Legged_Dumbbell_Deadlift-1.webp"
+    ]
+  },
+  {
+    "id": "Sumo_Deadlift",
+    "nome": "Levantamento terra sumô",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Sumo_Deadlift-0.webp",
+      "exercicios/Sumo_Deadlift-1.webp"
+    ]
+  },
+  {
+    "id": "Good_Morning",
+    "nome": "Bom dia (good morning)",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Good_Morning-0.webp",
+      "exercicios/Good_Morning-1.webp"
+    ]
+  },
+  {
+    "id": "Glute_Ham_Raise",
+    "nome": "Flexão de pernas no GHD",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Glute_Ham_Raise-0.webp",
+      "exercicios/Glute_Ham_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Reverse_Hyperextension",
+    "nome": "Hiperextensão reversa",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Reverse_Hyperextension-0.webp",
+      "exercicios/Reverse_Hyperextension-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Hip_Thrust",
+    "nome": "Elevação pélvica com barra",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Barbell_Hip_Thrust-0.webp",
+      "exercicios/Barbell_Hip_Thrust-1.webp"
+    ]
+  },
+  {
+    "id": "Barbell_Glute_Bridge",
+    "nome": "Ponte de glúteos com barra",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Barbell_Glute_Bridge-0.webp",
+      "exercicios/Barbell_Glute_Bridge-1.webp"
+    ]
+  },
+  {
+    "id": "Butt_Lift_Bridge",
+    "nome": "Ponte de glúteos",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Butt_Lift_Bridge-0.webp",
+      "exercicios/Butt_Lift_Bridge-1.webp"
+    ]
+  },
+  {
+    "id": "Glute_Kickback",
+    "nome": "Coice de glúteo",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Glute_Kickback-0.webp",
+      "exercicios/Glute_Kickback-1.webp"
+    ]
+  },
+  {
+    "id": "One-Legged_Cable_Kickback",
+    "nome": "Coice de glúteo no cabo",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/One-Legged_Cable_Kickback-0.webp",
+      "exercicios/One-Legged_Cable_Kickback-1.webp"
+    ]
+  },
+  {
+    "id": "Pull_Through",
+    "nome": "Pull through no cabo",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Pull_Through-0.webp",
+      "exercicios/Pull_Through-1.webp"
+    ]
+  },
+  {
+    "id": "Thigh_Abductor",
+    "nome": "Cadeira abdutora",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Thigh_Abductor-0.webp",
+      "exercicios/Thigh_Abductor-1.webp"
+    ]
+  },
+  {
+    "id": "Thigh_Adductor",
+    "nome": "Cadeira adutora",
+    "grupo": "Posterior e glúteos",
+    "imagens": [
+      "exercicios/Thigh_Adductor-0.webp",
+      "exercicios/Thigh_Adductor-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Calf_Raises",
+    "nome": "Panturrilha em pé",
+    "grupo": "Panturrilha",
+    "imagens": [
+      "exercicios/Standing_Calf_Raises-0.webp",
+      "exercicios/Standing_Calf_Raises-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Calf_Raise",
+    "nome": "Panturrilha sentado",
+    "grupo": "Panturrilha",
+    "imagens": [
+      "exercicios/Seated_Calf_Raise-0.webp",
+      "exercicios/Seated_Calf_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Calf_Press_On_The_Leg_Press_Machine",
+    "nome": "Panturrilha no leg press",
+    "grupo": "Panturrilha",
+    "imagens": [
+      "exercicios/Calf_Press_On_The_Leg_Press_Machine-0.webp",
+      "exercicios/Calf_Press_On_The_Leg_Press_Machine-1.webp"
+    ]
+  },
+  {
+    "id": "Donkey_Calf_Raises",
+    "nome": "Panturrilha burrinho (donkey)",
+    "grupo": "Panturrilha",
+    "imagens": [
+      "exercicios/Donkey_Calf_Raises-0.webp",
+      "exercicios/Donkey_Calf_Raises-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Dumbbell_Calf_Raise",
+    "nome": "Panturrilha em pé com halteres",
+    "grupo": "Panturrilha",
+    "imagens": [
+      "exercicios/Standing_Dumbbell_Calf_Raise-0.webp",
+      "exercicios/Standing_Dumbbell_Calf_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Smith_Machine_Calf_Raise",
+    "nome": "Panturrilha no Smith",
+    "grupo": "Panturrilha",
+    "imagens": [
+      "exercicios/Smith_Machine_Calf_Raise-0.webp",
+      "exercicios/Smith_Machine_Calf_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Crunches",
+    "nome": "Abdominal crunch",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Crunches-0.webp",
+      "exercicios/Crunches-1.webp"
+    ]
+  },
+  {
+    "id": "Sit-Up",
+    "nome": "Abdominal completo (sit-up)",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Sit-Up-0.webp",
+      "exercicios/Sit-Up-1.webp"
+    ]
+  },
+  {
+    "id": "Decline_Crunch",
+    "nome": "Abdominal declinado",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Decline_Crunch-0.webp",
+      "exercicios/Decline_Crunch-1.webp"
+    ]
+  },
+  {
+    "id": "Reverse_Crunch",
+    "nome": "Abdominal infra (crunch reverso)",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Reverse_Crunch-0.webp",
+      "exercicios/Reverse_Crunch-1.webp"
+    ]
+  },
+  {
+    "id": "Oblique_Crunches",
+    "nome": "Abdominal oblíquo",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Oblique_Crunches-0.webp",
+      "exercicios/Oblique_Crunches-1.webp"
+    ]
+  },
+  {
+    "id": "Air_Bike",
+    "nome": "Abdominal bicicleta",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Air_Bike-0.webp",
+      "exercicios/Air_Bike-1.webp"
+    ]
+  },
+  {
+    "id": "Cable_Crunch",
+    "nome": "Abdominal no cabo",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Cable_Crunch-0.webp",
+      "exercicios/Cable_Crunch-1.webp"
+    ]
+  },
+  {
+    "id": "Ab_Crunch_Machine",
+    "nome": "Abdominal na máquina",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Ab_Crunch_Machine-0.webp",
+      "exercicios/Ab_Crunch_Machine-1.webp"
+    ]
+  },
+  {
+    "id": "Hanging_Leg_Raise",
+    "nome": "Elevação de pernas suspenso na barra",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Hanging_Leg_Raise-0.webp",
+      "exercicios/Hanging_Leg_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Flat_Bench_Lying_Leg_Raise",
+    "nome": "Elevação de pernas deitado no banco",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Flat_Bench_Lying_Leg_Raise-0.webp",
+      "exercicios/Flat_Bench_Lying_Leg_Raise-1.webp"
+    ]
+  },
+  {
+    "id": "Ab_Roller",
+    "nome": "Roda abdominal",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Ab_Roller-0.webp",
+      "exercicios/Ab_Roller-1.webp"
+    ]
+  },
+  {
+    "id": "Plank",
+    "nome": "Prancha",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Plank-0.webp",
+      "exercicios/Plank-1.webp"
+    ]
+  },
+  {
+    "id": "Side_Bridge",
+    "nome": "Prancha lateral",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Side_Bridge-0.webp",
+      "exercicios/Side_Bridge-1.webp"
+    ]
+  },
+  {
+    "id": "Dead_Bug",
+    "nome": "Dead bug",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Dead_Bug-0.webp",
+      "exercicios/Dead_Bug-1.webp"
+    ]
+  },
+  {
+    "id": "Mountain_Climbers",
+    "nome": "Escalador (mountain climber)",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Mountain_Climbers-0.webp",
+      "exercicios/Mountain_Climbers-1.webp"
+    ]
+  },
+  {
+    "id": "Russian_Twist",
+    "nome": "Rotação russa",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Russian_Twist-0.webp",
+      "exercicios/Russian_Twist-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Cable_Wood_Chop",
+    "nome": "Lenhador no cabo",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Standing_Cable_Wood_Chop-0.webp",
+      "exercicios/Standing_Cable_Wood_Chop-1.webp"
+    ]
+  },
+  {
+    "id": "Pallof_Press",
+    "nome": "Pallof press",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Pallof_Press-0.webp",
+      "exercicios/Pallof_Press-1.webp"
+    ]
+  },
+  {
+    "id": "Dumbbell_Side_Bend",
+    "nome": "Flexão lateral com halter",
+    "grupo": "Abdômen",
+    "imagens": [
+      "exercicios/Dumbbell_Side_Bend-0.webp",
+      "exercicios/Dumbbell_Side_Bend-1.webp"
+    ]
+  },
+  {
+    "id": "Running_Treadmill",
+    "nome": "Corrida na esteira",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Running_Treadmill-0.webp",
+      "exercicios/Running_Treadmill-1.webp"
+    ]
+  },
+  {
+    "id": "Jogging_Treadmill",
+    "nome": "Trote na esteira",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Jogging_Treadmill-0.webp",
+      "exercicios/Jogging_Treadmill-1.webp"
+    ]
+  },
+  {
+    "id": "Walking_Treadmill",
+    "nome": "Caminhada na esteira",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Walking_Treadmill-0.webp",
+      "exercicios/Walking_Treadmill-1.webp"
+    ]
+  },
+  {
+    "id": "Bicycling_Stationary",
+    "nome": "Bicicleta ergométrica",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Bicycling_Stationary-0.webp",
+      "exercicios/Bicycling_Stationary-1.webp"
+    ]
+  },
+  {
+    "id": "Recumbent_Bike",
+    "nome": "Bicicleta horizontal",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Recumbent_Bike-0.webp",
+      "exercicios/Recumbent_Bike-1.webp"
+    ]
+  },
+  {
+    "id": "Elliptical_Trainer",
+    "nome": "Elíptico",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Elliptical_Trainer-0.webp",
+      "exercicios/Elliptical_Trainer-1.webp"
+    ]
+  },
+  {
+    "id": "Stairmaster",
+    "nome": "Simulador de escada",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Stairmaster-0.webp",
+      "exercicios/Stairmaster-1.webp"
+    ]
+  },
+  {
+    "id": "Rowing_Stationary",
+    "nome": "Remo ergométrico",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Rowing_Stationary-0.webp",
+      "exercicios/Rowing_Stationary-1.webp"
+    ]
+  },
+  {
+    "id": "Rope_Jumping",
+    "nome": "Pular corda",
+    "grupo": "Cardio",
+    "imagens": [
+      "exercicios/Rope_Jumping-0.webp",
+      "exercicios/Rope_Jumping-1.webp"
+    ]
+  },
+  {
+    "id": "Hamstring_Stretch",
+    "nome": "Alongamento de posterior de coxa",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Hamstring_Stretch-0.webp",
+      "exercicios/Hamstring_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Quad_Stretch",
+    "nome": "Alongamento de quadríceps",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Quad_Stretch-0.webp",
+      "exercicios/Quad_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Gastrocnemius_Calf_Stretch",
+    "nome": "Alongamento de panturrilha em pé",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Standing_Gastrocnemius_Calf_Stretch-0.webp",
+      "exercicios/Standing_Gastrocnemius_Calf_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Chest_And_Front_Of_Shoulder_Stretch",
+    "nome": "Alongamento de peito e ombro",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Chest_And_Front_Of_Shoulder_Stretch-0.webp",
+      "exercicios/Chest_And_Front_Of_Shoulder_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Shoulder_Stretch",
+    "nome": "Alongamento de ombro",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Shoulder_Stretch-0.webp",
+      "exercicios/Shoulder_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Triceps_Stretch",
+    "nome": "Alongamento de tríceps",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Triceps_Stretch-0.webp",
+      "exercicios/Triceps_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Standing_Biceps_Stretch",
+    "nome": "Alongamento de bíceps",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Standing_Biceps_Stretch-0.webp",
+      "exercicios/Standing_Biceps_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Kneeling_Hip_Flexor",
+    "nome": "Alongamento de flexor do quadril",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Kneeling_Hip_Flexor-0.webp",
+      "exercicios/Kneeling_Hip_Flexor-1.webp"
+    ]
+  },
+  {
+    "id": "Seated_Glute",
+    "nome": "Alongamento de glúteo sentado",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Seated_Glute-0.webp",
+      "exercicios/Seated_Glute-1.webp"
+    ]
+  },
+  {
+    "id": "Side_Neck_Stretch",
+    "nome": "Alongamento lateral do pescoço",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Side_Neck_Stretch-0.webp",
+      "exercicios/Side_Neck_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Childs_Pose",
+    "nome": "Postura da criança",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Childs_Pose-0.webp",
+      "exercicios/Childs_Pose-1.webp"
+    ]
+  },
+  {
+    "id": "Cat_Stretch",
+    "nome": "Alongamento gato (coluna)",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Cat_Stretch-0.webp",
+      "exercicios/Cat_Stretch-1.webp"
+    ]
+  },
+  {
+    "id": "Hug_Knees_To_Chest",
+    "nome": "Joelhos ao peito",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Hug_Knees_To_Chest-0.webp",
+      "exercicios/Hug_Knees_To_Chest-1.webp"
+    ]
+  },
+  {
+    "id": "Worlds_Greatest_Stretch",
+    "nome": "Alongamento completo (World's Greatest Stretch)",
+    "grupo": "Alongamento",
+    "imagens": [
+      "exercicios/Worlds_Greatest_Stretch-0.webp",
+      "exercicios/Worlds_Greatest_Stretch-1.webp"
+    ]
+  }
+]
