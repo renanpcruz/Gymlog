@@ -26,9 +26,13 @@ function telaMensagem(titulo, texto) {
 
 function htmlItem(ex, indice) {
   const detalhes = detalhesExercicio(ex);
+  const imagem = ex.imagens && ex.imagens[0]
+    ? `<img class="item-treino__imagem" src="${escaparHtml(ex.imagens[0])}" alt="" loading="lazy" />`
+    : "";
   return `
     <label class="item-treino ${ex.concluido ? "item-treino--feito" : ""}">
       <input type="checkbox" data-indice="${indice}" ${ex.concluido ? "checked" : ""} />
+      ${imagem}
       <span>
         <span class="item-treino__nome">${escaparHtml(ex.nome)}</span>
         ${detalhes ? `<span class="item-treino__detalhe">${escaparHtml(detalhes)}</span>` : ""}

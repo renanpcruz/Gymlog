@@ -1,0 +1,215 @@
+# Seleção de exercícios do GymLog (proposta)
+# Formato: id da biblioteca | Nome em português | Grupo
+# Para REMOVER um exercício: apague a linha.
+# Para RENOMEAR: edite só o texto do meio.
+# Não altere o id (primeira coluna): ele aponta para as imagens.
+# Linhas começadas com # são ignoradas.
+
+# ---------- Peito ----------
+Barbell_Bench_Press_-_Medium_Grip | Supino reto com barra | Peito
+Barbell_Incline_Bench_Press_-_Medium_Grip | Supino inclinado com barra | Peito
+Decline_Barbell_Bench_Press | Supino declinado com barra | Peito
+Dumbbell_Bench_Press | Supino reto com halteres | Peito
+Incline_Dumbbell_Press | Supino inclinado com halteres | Peito
+Decline_Dumbbell_Bench_Press | Supino declinado com halteres | Peito
+Machine_Bench_Press | Supino na máquina | Peito
+Smith_Machine_Bench_Press | Supino reto no Smith | Peito
+Smith_Machine_Incline_Bench_Press | Supino inclinado no Smith | Peito
+Dumbbell_Flyes | Crucifixo reto com halteres | Peito
+Incline_Dumbbell_Flyes | Crucifixo inclinado com halteres | Peito
+Butterfly | Crucifixo na máquina (voador) | Peito
+Cable_Crossover | Crucifixo no cabo (crossover) | Peito
+Low_Cable_Crossover | Crucifixo no cabo, polia baixa | Peito
+Pushups | Flexão de braço | Peito
+Push-Up_Wide | Flexão de braço aberta | Peito
+Incline_Push-Up | Flexão de braço inclinada | Peito
+Decline_Push-Up | Flexão de braço declinada | Peito
+Dips_-_Chest_Version | Paralelas (foco no peito) | Peito
+Bent-Arm_Dumbbell_Pullover | Pullover com halter | Peito
+
+# ---------- Costas ----------
+Wide-Grip_Lat_Pulldown | Puxada frontal aberta | Costas
+Close-Grip_Front_Lat_Pulldown | Puxada frontal, pegada fechada | Costas
+V-Bar_Pulldown | Puxada com triângulo | Costas
+Underhand_Cable_Pulldowns | Puxada supinada no cabo | Costas
+Straight-Arm_Pulldown | Pulldown com braços estendidos | Costas
+Pullups | Barra fixa (pegada pronada) | Costas
+Chin-Up | Barra fixa supinada | Costas
+Band_Assisted_Pull-Up | Barra fixa assistida com elástico | Costas
+Seated_Cable_Rows | Remada sentada no cabo | Costas
+Seated_One-arm_Cable_Pulley_Rows | Remada unilateral sentada no cabo | Costas
+Bent_Over_Barbell_Row | Remada curvada com barra | Costas
+Reverse_Grip_Bent-Over_Rows | Remada curvada supinada | Costas
+Bent_Over_Two-Dumbbell_Row | Remada curvada com halteres | Costas
+One-Arm_Dumbbell_Row | Remada unilateral com halter (serrote) | Costas
+T-Bar_Row_with_Handle | Remada cavalinho (T-bar) | Costas
+Smith_Machine_Bent_Over_Row | Remada curvada no Smith | Costas
+Inverted_Row | Remada invertida | Costas
+Leverage_High_Row | Remada alta na máquina | Costas
+Leverage_Iso_Row | Remada articulada na máquina | Costas
+Barbell_Deadlift | Levantamento terra | Costas
+Rack_Pulls | Rack pull | Costas
+Hyperextensions_Back_Extensions | Extensão lombar (hiperextensão) | Costas
+
+# ---------- Ombros ----------
+Dumbbell_Shoulder_Press | Desenvolvimento com halteres | Ombros
+Seated_Dumbbell_Press | Desenvolvimento sentado com halteres | Ombros
+Seated_Barbell_Military_Press | Desenvolvimento militar sentado com barra | Ombros
+Standing_Military_Press | Desenvolvimento militar em pé | Ombros
+Arnold_Dumbbell_Press | Desenvolvimento Arnold | Ombros
+Machine_Shoulder_Military_Press | Desenvolvimento na máquina | Ombros
+Smith_Machine_Overhead_Shoulder_Press | Desenvolvimento no Smith | Ombros
+Side_Lateral_Raise | Elevação lateral com halteres | Ombros
+Seated_Side_Lateral_Raise | Elevação lateral sentado com halteres | Ombros
+Standing_Low-Pulley_Deltoid_Raise | Elevação lateral no cabo | Ombros
+Front_Dumbbell_Raise | Elevação frontal com halteres | Ombros
+Front_Plate_Raise | Elevação frontal com anilha | Ombros
+Front_Cable_Raise | Elevação frontal no cabo | Ombros
+Reverse_Flyes | Crucifixo inverso com halteres | Ombros
+Reverse_Machine_Flyes | Crucifixo inverso na máquina | Ombros
+Cable_Rear_Delt_Fly | Crucifixo inverso no cabo | Ombros
+Seated_Bent-Over_Rear_Delt_Raise | Elevação posterior sentado inclinado | Ombros
+Face_Pull | Face pull | Ombros
+Upright_Barbell_Row | Remada alta com barra | Ombros
+
+# ---------- Trapézio ----------
+Barbell_Shrug | Encolhimento com barra | Trapézio
+Dumbbell_Shrug | Encolhimento com halteres | Trapézio
+Standing_Dumbbell_Upright_Row | Remada alta com halteres | Trapézio
+
+# ---------- Bíceps ----------
+Barbell_Curl | Rosca direta com barra | Bíceps
+EZ-Bar_Curl | Rosca direta com barra W | Bíceps
+Dumbbell_Bicep_Curl | Rosca direta com halteres | Bíceps
+Dumbbell_Alternate_Bicep_Curl | Rosca alternada com halteres | Bíceps
+Hammer_Curls | Rosca martelo | Bíceps
+Alternate_Hammer_Curl | Rosca martelo alternada | Bíceps
+Cable_Hammer_Curls_-_Rope_Attachment | Rosca martelo na corda (cabo) | Bíceps
+Incline_Dumbbell_Curl | Rosca inclinada com halteres | Bíceps
+Preacher_Curl | Rosca Scott | Bíceps
+Concentration_Curls | Rosca concentrada | Bíceps
+Standing_Biceps_Cable_Curl | Rosca no cabo em pé | Bíceps
+High_Cable_Curls | Rosca no cabo, polia alta | Bíceps
+Machine_Bicep_Curl | Rosca na máquina | Bíceps
+Reverse_Barbell_Curl | Rosca inversa com barra | Bíceps
+Zottman_Curl | Rosca Zottman | Bíceps
+Spider_Curl | Rosca aranha | Bíceps
+
+# ---------- Tríceps ----------
+Triceps_Pushdown | Tríceps pulley (barra reta) | Tríceps
+Triceps_Pushdown_-_Rope_Attachment | Tríceps na corda | Tríceps
+Triceps_Pushdown_-_V-Bar_Attachment | Tríceps pulley com barra V | Tríceps
+Reverse_Grip_Triceps_Pushdown | Tríceps pulley, pegada invertida | Tríceps
+EZ-Bar_Skullcrusher | Tríceps testa com barra W | Tríceps
+Lying_Dumbbell_Tricep_Extension | Tríceps testa com halteres | Tríceps
+Triceps_Overhead_Extension_with_Rope | Tríceps francês na corda (cabo) | Tríceps
+Standing_Dumbbell_Triceps_Extension | Tríceps francês com halter em pé | Tríceps
+Seated_Triceps_Press | Tríceps francês sentado | Tríceps
+Tricep_Dumbbell_Kickback | Tríceps coice com halter | Tríceps
+Cable_One_Arm_Tricep_Extension | Tríceps unilateral no cabo | Tríceps
+Machine_Triceps_Extension | Tríceps na máquina | Tríceps
+Close-Grip_Barbell_Bench_Press | Supino fechado com barra | Tríceps
+Bench_Dips | Mergulho no banco | Tríceps
+Dips_-_Triceps_Version | Paralelas (foco no tríceps) | Tríceps
+
+# ---------- Antebraço ----------
+Palms-Up_Barbell_Wrist_Curl_Over_A_Bench | Rosca de punho com barra (palmas para cima) | Antebraço
+Palms-Down_Wrist_Curl_Over_A_Bench | Rosca de punho inversa (palmas para baixo) | Antebraço
+Wrist_Roller | Rolo de punho | Antebraço
+Farmers_Walk | Caminhada do fazendeiro | Antebraço
+
+# ---------- Quadríceps ----------
+Barbell_Squat | Agachamento livre com barra | Quadríceps
+Barbell_Full_Squat | Agachamento completo com barra | Quadríceps
+Front_Barbell_Squat | Agachamento frontal | Quadríceps
+Goblet_Squat | Agachamento goblet | Quadríceps
+Bodyweight_Squat | Agachamento livre (peso corporal) | Quadríceps
+Smith_Machine_Squat | Agachamento no Smith | Quadríceps
+Hack_Squat | Agachamento hack | Quadríceps
+Weighted_Sissy_Squat | Agachamento sissy com peso | Quadríceps
+Leg_Press | Leg press | Quadríceps
+Leg_Extensions | Cadeira extensora | Quadríceps
+Dumbbell_Lunges | Avanço com halteres | Quadríceps
+Barbell_Lunge | Avanço com barra | Quadríceps
+Barbell_Walking_Lunge | Passada com barra | Quadríceps
+Bodyweight_Walking_Lunge | Passada (peso corporal) | Quadríceps
+Dumbbell_Rear_Lunge | Afundo para trás com halteres | Quadríceps
+Split_Squat_with_Dumbbells | Afundo estático com halteres | Quadríceps
+Dumbbell_Step_Ups | Step-up com halteres | Quadríceps
+Barbell_Step_Ups | Step-up com barra | Quadríceps
+
+# ---------- Posterior e glúteos ----------
+Lying_Leg_Curls | Mesa flexora | Posterior e glúteos
+Seated_Leg_Curl | Cadeira flexora | Posterior e glúteos
+Standing_Leg_Curl | Flexora em pé | Posterior e glúteos
+Romanian_Deadlift | Stiff (terra romeno) | Posterior e glúteos
+Stiff-Legged_Barbell_Deadlift | Stiff com barra | Posterior e glúteos
+Stiff-Legged_Dumbbell_Deadlift | Stiff com halteres | Posterior e glúteos
+Sumo_Deadlift | Levantamento terra sumô | Posterior e glúteos
+Good_Morning | Bom dia (good morning) | Posterior e glúteos
+Glute_Ham_Raise | Flexão de pernas no GHD | Posterior e glúteos
+Reverse_Hyperextension | Hiperextensão reversa | Posterior e glúteos
+Barbell_Hip_Thrust | Elevação pélvica com barra | Posterior e glúteos
+Barbell_Glute_Bridge | Ponte de glúteos com barra | Posterior e glúteos
+Butt_Lift_Bridge | Ponte de glúteos | Posterior e glúteos
+Glute_Kickback | Coice de glúteo | Posterior e glúteos
+One-Legged_Cable_Kickback | Coice de glúteo no cabo | Posterior e glúteos
+Pull_Through | Pull through no cabo | Posterior e glúteos
+Thigh_Abductor | Cadeira abdutora | Posterior e glúteos
+Thigh_Adductor | Cadeira adutora | Posterior e glúteos
+
+# ---------- Panturrilha ----------
+Standing_Calf_Raises | Panturrilha em pé | Panturrilha
+Seated_Calf_Raise | Panturrilha sentado | Panturrilha
+Calf_Press_On_The_Leg_Press_Machine | Panturrilha no leg press | Panturrilha
+Donkey_Calf_Raises | Panturrilha burrinho (donkey) | Panturrilha
+Standing_Dumbbell_Calf_Raise | Panturrilha em pé com halteres | Panturrilha
+Smith_Machine_Calf_Raise | Panturrilha no Smith | Panturrilha
+
+# ---------- Abdômen ----------
+Crunches | Abdominal crunch | Abdômen
+Sit-Up | Abdominal completo (sit-up) | Abdômen
+Decline_Crunch | Abdominal declinado | Abdômen
+Reverse_Crunch | Abdominal infra (crunch reverso) | Abdômen
+Oblique_Crunches | Abdominal oblíquo | Abdômen
+Air_Bike | Abdominal bicicleta | Abdômen
+Cable_Crunch | Abdominal no cabo | Abdômen
+Ab_Crunch_Machine | Abdominal na máquina | Abdômen
+Hanging_Leg_Raise | Elevação de pernas suspenso na barra | Abdômen
+Flat_Bench_Lying_Leg_Raise | Elevação de pernas deitado no banco | Abdômen
+Ab_Roller | Roda abdominal | Abdômen
+Plank | Prancha | Abdômen
+Side_Bridge | Prancha lateral | Abdômen
+Dead_Bug | Dead bug | Abdômen
+Mountain_Climbers | Escalador (mountain climber) | Abdômen
+Russian_Twist | Rotação russa | Abdômen
+Standing_Cable_Wood_Chop | Lenhador no cabo | Abdômen
+Pallof_Press | Pallof press | Abdômen
+Dumbbell_Side_Bend | Flexão lateral com halter | Abdômen
+
+# ---------- Cardio (opcional: apague este bloco se não quiser) ----------
+Running_Treadmill | Corrida na esteira | Cardio
+Jogging_Treadmill | Trote na esteira | Cardio
+Walking_Treadmill | Caminhada na esteira | Cardio
+Bicycling_Stationary | Bicicleta ergométrica | Cardio
+Recumbent_Bike | Bicicleta horizontal | Cardio
+Elliptical_Trainer | Elíptico | Cardio
+Stairmaster | Simulador de escada | Cardio
+Rowing_Stationary | Remo ergométrico | Cardio
+Rope_Jumping | Pular corda | Cardio
+
+# ---------- Alongamento (opcional: apague este bloco se não quiser) ----------
+Hamstring_Stretch | Alongamento de posterior de coxa | Alongamento
+Quad_Stretch | Alongamento de quadríceps | Alongamento
+Standing_Gastrocnemius_Calf_Stretch | Alongamento de panturrilha em pé | Alongamento
+Chest_And_Front_Of_Shoulder_Stretch | Alongamento de peito e ombro | Alongamento
+Shoulder_Stretch | Alongamento de ombro | Alongamento
+Triceps_Stretch | Alongamento de tríceps | Alongamento
+Standing_Biceps_Stretch | Alongamento de bíceps | Alongamento
+Kneeling_Hip_Flexor | Alongamento de flexor do quadril | Alongamento
+Seated_Glute | Alongamento de glúteo sentado | Alongamento
+Side_Neck_Stretch | Alongamento lateral do pescoço | Alongamento
+Childs_Pose | Postura da criança | Alongamento
+Cat_Stretch | Alongamento gato (coluna) | Alongamento
+Hug_Knees_To_Chest | Joelhos ao peito | Alongamento
+Worlds_Greatest_Stretch | Alongamento completo (World's Greatest Stretch) | Alongamento
